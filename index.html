@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>متجر أناقة حريمي</title>
+<meta name="claude:search" content="Arabic right-to-left online store for women's accessories, perfumes, hijabs, scarves, bandanas and isdal prayer dresses. Shoppers browse six categories, search, filter and sort, choose colours and sizes, fill a cart and get a ready WhatsApp order message. Rose, beige, off-white and gold with illustrated products. Women's fashion shop, boutique, catalogue.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=El+Messiri:wght@500;600;700&display=swap">
+<style>
+/* Fixed soft palette in both themes: rose leads, beige supports, gold is the accent */
+:root{color-scheme:light;--rose:#e8c1b8;--blush:#f7e6e0;--beige:#eadccb;--off:#fffaf6;--gold:#b98a3c;--wine:#5b2834;--ink:#38222a;--soft:#6d525a;--line:#e4d0c5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--off);color:var(--ink);font:16px/1.7 Almarai,Tahoma,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri",Almarai,Tahoma,serif;line-height:1.25;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,42px)}h3{font-size:20px}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 26px;border:0;border-radius:99px;background:var(--wine);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#74374a}.btn.alt{background:none;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--wine)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}svg{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--wine);color:#fff;text-align:center;font-size:14px;padding:7px 16px}
+header{position:sticky;top:0;z-index:5;background:var(--off);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap}
+.logo{font:700 25px "El Messiri",Tahoma,serif;color:var(--wine);text-decoration:none}
+nav{display:flex;gap:4px;flex:1}nav a{color:var(--ink);text-decoration:none;padding:9px 12px;border-radius:99px}nav a:hover{background:var(--blush)}
+.cartb{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;border:0;border-radius:99px;background:var(--rose);font-weight:700}
+.cartb b{min-width:24px;height:24px;border-radius:99px;background:var(--wine);color:#fff;font-size:14px;line-height:24px;text-align:center}
+@media(max-width:640px){nav{order:3;flex-basis:100%;justify-content:space-between}nav a{padding:9px 5px;font-size:15px;white-space:nowrap}.logo{flex:1}html{scroll-padding-top:124px}}
+</style>
+<p class="demo" id="demo">نسخة عرض: المنتجات والأسعار والعروض تجريبية لحين إضافة بيانات المتجر</p>
+<header><div class="in">
+  <a class="logo" href="#top" data-name>اسم المتجر</a>
+  <nav aria-label="القائمة"><a href="#cats">الأقسام</a><a href="#offers">العروض</a><a href="#products">المنتجات</a><a href="#order">الطلب والتوصيل</a></nav>
+  <button class="cartb" id="openCart" type="button">السلة <b id="count" aria-live="polite">0</b></button>
+</div></header>
+
+<main id="top">
+<style>
+.hero{background:var(--rose);display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.hero>div{padding:32px max(5vw,16px) 40px;align-self:center}
+.hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:700;color:var(--wine);line-height:1.2}
+.hero p{font-size:18px;max-width:34ch;margin:16px 0 26px}
+.hero .go{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{width:100%;height:clamp(300px,82vw,440px)}
+.deal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:26px;padding:14px 18px;background:var(--off);border-radius:20px;max-width:440px}
+.deal>b{font:700 34px/1 "El Messiri",Tahoma,serif;color:#8a6120}.deal>span{flex:1 1 150px;line-height:1.5}.deal small{display:block;font-size:14px;color:var(--soft)}
+@media(min-width:680px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.hero>div{padding-left:0;padding-right:max(5vw,calc((100vw - 1240px)/2))}.hero svg{height:clamp(440px,48vw,620px)}}
+</style>
+<section class="hero">
+  <div>
+    <h1>أناقتك في أدق التفاصيل</h1>
+    <p>إكسسوارات وعطور وطرح واسكارفات وبندنات وإسدالات، بألوان هادية تليق عليكي كل يوم.</p>
+    <span class="go"><a class="btn" href="#products">تسوّقي دلوقتي</a><a class="btn alt" href="#offers">شوفي العروض</a></span>
+    <div class="deal" id="deal"></div>
+  </div>
+  <svg viewBox="0 0 640 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="زجاجة عطر ذهبية ووشاح حرير وردي وحلق وعقد لؤلؤ على قواعد بيج">
+    <defs>
+      <linearGradient id="wl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d9d0"/><stop offset="1" stop-color="#dfa99f"/></linearGradient>
+      <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4e6"/><stop offset="1" stop-color="#f5d5bf"/></linearGradient>
+      <linearGradient id="gd" x1="0" x2="1"><stop stop-color="#f3d998"/><stop offset=".45" stop-color="#cf9f4c"/><stop offset="1" stop-color="#95692a"/></linearGradient>
+      <linearGradient id="gl" x1="0" x2="1"><stop stop-color="#fff3ea"/><stop offset=".5" stop-color="#f0bfae"/><stop offset="1" stop-color="#cb8579"/></linearGradient>
+      <linearGradient id="si" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c77f80"/><stop offset=".3" stop-color="#efb9b3"/><stop offset=".55" stop-color="#c27779"/><stop offset=".8" stop-color="#e9aba7"/><stop offset="1" stop-color="#a95c64"/></linearGradient>
+      <linearGradient id="pl" x1="0" x2="1"><stop stop-color="#fff8ef"/><stop offset="1" stop-color="#d9c0a7"/></linearGradient>
+      <radialGradient id="pr" cx=".35" cy=".3"><stop stop-color="#fff"/><stop offset="1" stop-color="#e2cbb9"/></radialGradient>
+    </defs>
+    <path fill="url(#wl)" d="M0 0h640v600H0z"/>
+    <path fill="#cf958c" d="M350 470V210a150 150 0 01300 0v260z" opacity=".55"/>
+    <path fill="url(#sk)" d="M325 470V205a145 145 0 01290 0v265z"/>
+    <circle cx="500" cy="170" r="52" fill="#fffaf0"/>
+    <path fill="#fff" opacity=".22" d="M0 60 330 470H60L0 390zM60 0h90l330 470H390z"/>
+    <path fill="#e9d6c3" d="M0 465h640v135H0z"/><path fill="#f6e8da" d="M0 465h640v10H0z"/>
+    <path fill="#b98d7b" opacity=".35" d="M250 540h390v30H290zM60 556h210l40 24H90z"/>
+    <path fill="url(#pl)" d="M230 330h210v220H230z"/><ellipse cx="335" cy="550" rx="105" ry="20" fill="#d9c0a7"/><path fill="url(#pl)" d="M230 330h210v221H230z"/><ellipse cx="335" cy="330" rx="105" ry="20" fill="#fffaf3"/>
+    <path fill="url(#pl)" d="M440 430h160v126H440z"/><ellipse cx="520" cy="556" rx="80" ry="15" fill="#d3b99f"/><ellipse cx="520" cy="430" rx="80" ry="15" fill="#fffaf3"/>
+    <path fill="url(#si)" d="M262 322c40-22 96-12 104 10 8 26-34 46-42 86-10 52 26 80 0 122-20 34-90 50-168 46-40-2-66-20-54-38 16-24 74-18 96-54 24-40-4-76 8-116 8-26 28-44 56-56z"/>
+    <path fill="none" stroke="#8f4650" stroke-width="5" opacity=".4" d="M300 326c-34 30-56 60-52 104 4 50 14 90-24 120-24 18-62 22-92 20M340 336c-34 30-48 62-46 100 4 46 14 76-14 106"/>
+    <path fill="none" stroke="#ffe3dc" stroke-width="5" opacity=".7" d="M280 324c-40 28-58 62-54 106 4 44 0 82-30 106M322 332c-30 26-46 60-46 96 2 40 12 70-6 100"/>
+    <ellipse cx="352" cy="324" rx="66" ry="9" fill="#9a6655" opacity=".35"/>
+    <path fill="url(#gl)" d="M282 168q0-18 18-18h84q18 0 18 18v134q0 20-20 20h-80q-20 0-20-20z"/>
+    <path fill="#c98767" opacity=".55" d="M294 208q48 14 96 0v90q0 12-12 12h-72q-12 0-12-12z"/>
+    <path fill="#fff" opacity=".65" d="M292 166h10v138h-10z"/>
+    <path fill="#fffaf3" d="M312 224h60v48h-60z"/><path fill="none" stroke="#b98a3c" stroke-width="2" d="M318 230h48v36h-48zM342 236c-10 8-10 16 0 24 10-8 10-16 0-24z"/>
+    <path fill="url(#gd)" d="M324 134h36v18h-36zM312 78q0-10 10-10h40q10 0 10 10v58h-60z"/><path fill="#fff" opacity=".45" d="M320 74h6v58h-6z"/>
+    <path fill="none" stroke="url(#gd)" stroke-width="7" stroke-linecap="round" d="M520 424V268M462 280q58-34 116 0"/><ellipse cx="520" cy="424" rx="30" ry="7" fill="#b98a3c"/>
+    <g id="er"><path fill="none" stroke="#b98a3c" stroke-width="3" d="M470 278v26"/><path fill="url(#gd)" d="M470 302c-22 30-22 56 0 62 22-6 22-32 0-62z"/><circle cx="470" cy="344" r="9" fill="url(#pr)"/></g><use href="#er" x="100"/>
+    <g fill="url(#pr)" id="pearls"></g>
+  </svg>
+</section>
+
+<style>
+#cats .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:14px;margin-top:26px}
+#cats button{border:0;padding:0 0 16px;background:none;text-align:center}
+#cats .pic{display:block;border-radius:999px 999px 18px 18px;background:var(--blush);padding:26px 14px 10px;margin-bottom:12px;transition:background .2s}
+#cats button:nth-child(even) .pic{background:var(--beige)}#cats button:hover .pic{background:var(--rose)}
+#cats svg{width:100%;height:150px}#cats strong{display:block;font:600 20px/1.4 "El Messiri",Tahoma,serif}#cats small{font-size:14px;color:var(--soft)}
+@media(max-width:480px){#cats .g{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){#cats .g{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="band" id="cats"><div class="in"><h2>اختاري القسم اللي يناسبك</h2><div class="g" id="catGrid"></div></div></section>
+
+<style>
+#offers{background:var(--wine);color:#fff}
+#offers .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px;margin-top:26px}
+#offers article{background:#fbeee8;color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+#offers .pic{display:flex;justify-content:center;background:var(--rose);padding:20px 12px 8px}#offers .pic svg{width:45%;height:170px}
+#offers .t{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+#offers .t p{flex:1}#offers .pr{font-weight:800;font-size:24px;color:var(--wine)}#offers del{font-size:16px;font-weight:400;color:var(--soft);margin-inline-start:8px}
+#offers small{font-size:14px;opacity:.9}
+</style>
+<section class="band" id="offers"><div class="in"><h2>مجموعات أوفر من شراء كل قطعة لوحدها</h2><div class="g" id="offerGrid"></div></div></section>
+
+<style>
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;margin:24px 0 14px}
+.tools input,.tools select,form input,form textarea,form select{width:100%;min-height:48px;padding:9px 16px;border:1.5px solid #cdb3a7;border-radius:14px;background:#fff;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips button{min-height:44px;padding:6px 18px;border-radius:99px;border:1.5px solid #cdb3a7;background:none}
+.chips [aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,46%),1fr));gap:26px 16px}
+#grid article{display:flex;flex-direction:column}
+#grid .pic{border:0;border-radius:20px;background:var(--blush);padding:20px 10px;width:100%;transition:background .2s}
+#grid article:nth-child(3n+2) .pic{background:var(--beige)}#grid .pic:hover{background:var(--rose)}#grid svg{width:100%;height:clamp(150px,22vw,220px)}
+#grid h3{margin:12px 0 2px;font-size:19px}#grid .m{font-size:14px;color:var(--soft);flex:1}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.sw i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px #0003}
+#grid .b{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}#grid .b b{font-size:18px;color:var(--wine)}
+#grid .b .btn{padding:4px 18px;min-height:44px}
+#none{text-align:center;padding:40px 0}
+@media(max-width:480px){.tools{grid-template-columns:1fr}#grid .b .btn{width:100%}}
+</style>
+<section class="band" id="products"><div class="in">
+  <h2 id="ptitle">كل المنتجات</h2>
+  <div class="tools"><input id="search" type="search" placeholder="ابحثي عن طرحة، عطر، حلق" aria-label="بحث في المنتجات">
+  <select id="sort" aria-label="ترتيب المنتجات"><option value="0">ترتيب المتجر</option><option value="1">السعر من الأقل</option><option value="-1">السعر من الأعلى</option></select></div>
+  <div class="chips" id="chips"></div>
+  <div id="grid"></div>
+  <p id="none" hidden>مفيش منتجات بالاسم ده. جربي كلمة تانية أو اختاري قسم من فوق.</p>
+</div></section>
+
+<style>
+#order{background:var(--beige)}
+#order .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px 56px;margin-top:24px}
+#order ol{margin:0;padding:0;list-style:none;display:grid;gap:18px}#order li{padding-inline-start:26px;position:relative}
+#order li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:13px;height:13px;background:var(--gold);transform:rotate(45deg);border-radius:3px}
+#order dl{margin:0}#order dl div{padding:12px 0;border-top:1px solid #cbb49c}#order dt{font-weight:800}#order dd{margin:0}
+footer{background:var(--wine);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:center}footer .logo{color:#fff}footer a{color:#fff}footer nav{flex:none;flex-wrap:wrap}footer nav a:hover{background:#74374a}
+</style>
+<section class="band" id="order"><div class="in"><h2>الطلب بيتم على واتساب</h2><div class="g">
+  <ol><li><b>اختاري المنتج واللون والمقاس</b><br>وضيفيهم للسلة، وعدّلي الكمية براحتك.</li><li><b>اكتبي بيانات التوصيل</b><br>الاسم والموبايل والعنوان، والموقع بيجهز رسالة الطلب.</li><li><b>ابعتي الرسالة واستني الرد</b><br>الطلب بيتأكد بعد رد المتجر عليكي في واتساب.</li></ol>
+  <dl id="policy"></dl>
+</div></div></section>
+</main>
+<footer class="band"><div class="in"><div><span class="logo" data-name>اسم المتجر</span><p>إكسسوارات، عطور، طرح، اسكارفات، بندنات وإسدالات.</p><p id="contact"></p></div>
+<nav aria-label="روابط"><a href="#cats">الأقسام</a><a href="#offers">العروض</a><a href="#products">المنتجات</a><a href="#order">الطلب والتوصيل</a></nav></div></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:var(--off);border-radius:24px;width:min(880px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:#38222a99}
+.x{position:absolute;top:12px;inset-inline-end:12px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:#fff;font-size:24px;line-height:1}
+#pd .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+#pd .pic{background:var(--rose);padding:30px;display:grid;place-items:center}#pd .pic svg{width:100%;height:clamp(200px,44vw,360px)}
+#pd .t{padding:28px 24px;display:grid;gap:14px;align-content:start}#pd h2{font-size:28px}
+#pd .p{font-size:24px;font-weight:800;color:var(--wine)}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:800;margin-bottom:6px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px;border-radius:99px;border:1.5px solid #cdb3a7;background:#fff}
+.opts [aria-pressed=true]{border-color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--wine);font-weight:700}
+.opts i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px #0003}
+#pd ul{margin:0;padding:0;list-style:none}#pd li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--line)}#pd li span{color:var(--soft)}
+.q{display:inline-flex;align-items:center;border:1.5px solid #cdb3a7;border-radius:99px;background:#fff}.q button{width:44px;height:44px;border:0;background:none;font-size:20px}.q b{min-width:22px;text-align:center}
+.err{color:#a01d32;font-weight:700}
+#cd{width:min(560px,calc(100vw - 24px))}#cd .w{padding:24px 22px;display:grid;gap:18px}
+.ln{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.ln .pic{background:var(--blush);border-radius:14px;padding:6px}.ln svg{width:100%;height:76px}
+.ln .r{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:6px}.ln .del{border:0;background:none;text-decoration:underline;min-height:44px;color:var(--soft)}
+.sum{display:flex;justify-content:space-between;font-size:20px;font-weight:800}
+form{display:grid;gap:12px}form label{font-weight:700;display:grid;gap:4px}form textarea{min-height:76px}
+[aria-invalid=true]{border-color:#a01d32!important}
+#msg{white-space:pre-wrap;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:16px;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#toast{position:fixed;inset-inline:16px;bottom:20px;margin:auto;width:fit-content;max-width:calc(100vw - 32px);background:var(--ink);color:#fff;border-radius:99px;padding:10px 24px;z-index:9}
+</style>
+<dialog id="pd" aria-labelledby="pdn"><button class="x" type="button" aria-label="إغلاق" data-close>×</button><div class="g"><div class="pic" id="pdpic"></div><div class="t" id="pdt"></div></div></dialog>
+<dialog id="cd" aria-labelledby="cdh"><button class="x" type="button" aria-label="إغلاق" data-close>×</button><div class="w">
+  <h2 id="cdh">سلة المشتريات</h2>
+  <div id="empty"><p>السلة فاضية. اختاري حاجة تعجبك وهتلاقيها هنا.</p><br><button class="btn" type="button" data-close>كمّلي التسوق</button></div>
+  <div id="full">
+    <div id="lines"></div><br>
+    <p class="sum"><span>إجمالي المنتجات</span><span id="total"></span></p><p id="ship"></p><br>
+    <form id="form" novalidate>
+      <h3>بيانات التوصيل</h3>
+      <label>الاسم<input id="fname" autocomplete="name"></label>
+      <label>رقم الموبايل<input id="fphone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+      <label>المحافظة والمنطقة<input id="farea"></label>
+      <label>العنوان بالتفصيل<input id="faddress" autocomplete="street-address"></label>
+      <label>ملاحظات (اختياري)<textarea id="fnotes"></textarea></label>
+      <p class="err" id="ferr" role="alert" hidden></p>
+      <button class="btn">جهّزي رسالة الطلب</button>
+    </form>
+  </div>
+  <div id="done" hidden>
+    <h3>رسالة الطلب جاهزة</h3><p id="donep"></p><br><div id="msg"></div><br>
+    <div class="acts"><a class="btn" id="wa" target="_blank" rel="noopener">افتحي واتساب</a><button class="btn alt" id="copy" type="button">انسخي الرسالة</button><button class="btn alt" id="back" type="button">تعديل الطلب</button></div>
+  </div>
+</div></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+/* ===== بيانات المتجر: عدّلي هنا فقط ===== */
+const STORE={
+  name:'اسم المتجر',
+  whatsapp:'',            // أرقام فقط بالصيغة الدولية، مثال: 2010xxxxxxxx
+  demo:true,              // false بعد إضافة البيانات الحقيقية
+  shipping:'',            // المناطق والتكلفة والمدة
+  exchange:'',            // شروط الاستبدال والاسترجاع
+  payment:''              // طرق الدفع
+};
+const CATS=[
+  {id:'acc',name:'الإكسسوارات',note:'حلق وعقود وأساور',art:'earring',c:'#cf9f4c'},
+  {id:'perf',name:'البرفانات والعطور',note:'زهري وشرقي وفاكهي',art:'bottle',c:'#dc9a8c'},
+  {id:'hijab',name:'الطرح والحجاب',note:'لليومي والمناسبات',art:'hijab',c:'#c98f8f'},
+  {id:'scarf',name:'الاسكارفات',note:'سادة ومنقوشة',art:'scarf',c:'#b56a72'},
+  {id:'band',name:'البندنات',note:'مريحة وعملية',art:'bandana',c:'#bfa27e'},
+  {id:'isdal',name:'الإسدالات',note:'واسعة وساترة',art:'isdal',c:'#a98a95'}
+];
+const C={gold:['ذهبي','#cf9f4c'],silver:['فضي','#b9bcc4'],rgold:['روز جولد','#d99a86'],beige:['بيج','#d3b795'],rose:['روز','#d99c9c'],off:['أوف وايت','#efe4d6'],wine:['نبيتي','#84394a'],black:['أسود','#3a3439'],mauve:['موف','#a88699'],brown:['بني','#8d6750'],navy:['كحلي','#3d4763'],pearl:['لؤلؤي','#efe4d6']};
+/* لإضافة صورة حقيقية لمنتج: img:'data:image/jpeg;base64,...' */
+const PRODUCTS=[
+  {id:'a1',cat:'acc',name:'حلق قطرة بلؤلؤة',art:'earring',price:180,colors:['gold','silver','rgold'],about:'حلق متدلي بشكل ناعم يليق مع الطرح ولبس الخروج.',info:{'النوع':'حلق','الخامة':'معدن مطلي','الطول':'4 سم','العناية':'يحفظ بعيدًا عن الماء والعطر'}},
+  {id:'a2',cat:'acc',name:'عقد بدلاية قلب',art:'necklace',price:220,colors:['gold','silver','rgold'],about:'سلسلة رفيعة بدلاية صغيرة، حلوة لوحدها أو مع سلسلة أطول.',info:{'النوع':'عقد','الخامة':'معدن مطلي','الطول':'45 سم','العناية':'يمسح بقماشة ناعمة'}},
+  {id:'a3',cat:'acc',name:'أسورة خرز لؤلؤي',art:'bracelet',price:150,colors:['pearl','rose','black'],about:'أسورة مطاطة سهلة اللبس بلمسة ذهبية.',info:{'النوع':'أسورة','الخامة':'خرز صناعي','المقاس':'مطاط','العناية':'تحفظ بعيدًا عن الماء'}},
+  {id:'p1',cat:'perf',name:'عطر زهري ناعم',art:'bottle',price:450,colors:['rose'],sizes:['50 مل','100 مل'],add:[0,250],about:'رائحة ورد خفيفة تناسب النهار والشغل.',info:{'التركيز':'أو دو برفان','العائلة العطرية':'زهرية','النوتات':'ورد، ياسمين، مسك'}},
+  {id:'p2',cat:'perf',name:'عطر عود وفانيليا',art:'round',price:520,colors:['brown'],sizes:['50 مل','100 مل'],add:[0,280],about:'رائحة شرقية دافية للمساء والمناسبات.',info:{'التركيز':'أو دو برفان','العائلة العطرية':'شرقية','النوتات':'عود، فانيليا، عنبر'}},
+  {id:'p3',cat:'perf',name:'بودي ميست فاكهي',art:'mist',price:190,colors:['mauve'],sizes:['200 مل'],about:'رذاذ منعش للجسم والشنطة.',info:{'التركيز':'بودي ميست','العائلة العطرية':'فاكهية','النوتات':'توت، خوخ، مسك'}},
+  {id:'h1',cat:'hijab',name:'طرحة شيفون سادة',art:'hijab',price:140,colors:['beige','rose','off','wine','black','navy'],about:'طرحة خفيفة بلون هادي تليق على لبس الشغل والخروج.',info:{'الخامة':'شيفون','المقاس':'180 × 70 سم','الشفافية':'شفافة، يفضل معاها بونيه','المطاطية':'غير مطاطة'}},
+  {id:'h2',cat:'hijab',name:'طرحة قطن ليكرا',art:'hijab',price:130,colors:['mauve','brown','black','off'],about:'ثابتة ومريحة لليوم الطويل.',info:{'الخامة':'قطن ليكرا','المقاس':'180 × 75 سم','الشفافية':'غير شفافة','المطاطية':'مطاطة، من غير دبابيس'}},
+  {id:'h3',cat:'hijab',name:'طرحة ساتان للمناسبات',art:'hijab',price:190,colors:['rgold','wine','navy'],about:'لمعة هادية للأفراح والسهرات.',info:{'الخامة':'ساتان','المقاس':'180 × 70 سم','الشفافية':'نصف شفافة','المطاطية':'غير مطاطة، تحتاج دبوس'}},
+  {id:'s1',cat:'scarf',name:'اسكارف حريري منقوش',art:'scarf',price:230,colors:['wine','navy','rose'],about:'يتلبس على الرقبة أو يتربط على الشنطة.',info:{'الخامة':'ساتان حريري الملمس','المقاس':'90 × 90 سم','الموسم':'كل المواسم'}},
+  {id:'s2',cat:'scarf',name:'اسكارف شتوي ناعم',art:'scarf',price:280,colors:['beige','brown','black'],about:'دافي وخفيف فوق الجاكيت أو البالطو.',info:{'الخامة':'صوف صناعي','المقاس':'190 × 65 سم','الموسم':'الشتاء'}},
+  {id:'b1',cat:'band',name:'بندانة بفيونكة',art:'bandana',price:85,colors:['rose','beige','black','wine'],about:'شكل ناعم للبيت والخروج.',info:{'الخامة':'قطن','المقاس':'مقاس واحد','المطاطية':'مطاطة من الخلف'}},
+  {id:'b2',cat:'band',name:'بندانة سادة عريضة',art:'bandana',price:70,colors:['mauve','off','navy'],about:'عملية تحت الطرحة أو للرياضة.',info:{'الخامة':'قطن ليكرا','المقاس':'مقاس واحد','المطاطية':'مطاطة بالكامل'}},
+  {id:'i1',cat:'isdal',name:'إسدال قطعة واحدة',art:'isdal',price:480,colors:['mauve','beige','navy','black'],sizes:['مقاس 1','مقاس 2'],about:'سهل اللبس للصلاة وللخروج السريع.',info:{'الخامة':'كريب','الطول':'150 أو 160 سم','الأكمام':'بأسورة مطاطة','الشفافية':'غير شفاف'}},
+  {id:'i2',cat:'isdal',name:'إسدال قطعتين بدانتيل',art:'isdal',price:560,colors:['rose','off','wine'],sizes:['مقاس 1','مقاس 2'],about:'خمار وجيبة بلمسة دانتيل، هدية جميلة لرمضان والعيد.',info:{'الخامة':'قطن مخلوط','الطول':'155 أو 165 سم','الأكمام':'واسعة','الشفافية':'غير شفاف'}}
+];
+/* off = نسبة الخصم على مجموع القطع */
+const OFFERS=[
+  {id:'o1',name:'طقم الخروجة',items:['h1','a1'],off:10,about:'طرحة شيفون مع حلق قطرة.'},
+  {id:'o2',name:'هدية العطر والاسكارف',items:['p1','s1'],off:15,about:'عطر زهري 50 مل مع اسكارف منقوش.'},
+  {id:'o3',name:'طقم الصلاة',items:['i1','b2'],off:10,about:'إسدال قطعة واحدة مع بندانة سادة.'}
+];
+/* ===== نهاية البيانات ===== */
+
+const $=i=>document.getElementById(i), P=i=>PRODUCTS.find(p=>p.id===i), O=i=>OFFERS.find(o=>o.id===i);
+const money=n=>n.toLocaleString('en-US')+' ج.م';
+const G='url(#gd)', hi='fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"', lo='fill="none" stroke="#2a1018" stroke-width="3" stroke-linecap="round" opacity=".2"';
+const drop=x=>`<path d="M${x} 40v30" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="${x}" cy="40" r="8" fill="currentColor"/><path fill="currentColor" d="M${x} 66c-34 46-32 96 0 104 32-8 34-58 0-104z"/><path fill="#2a1018" opacity=".16" d="M${x} 66c34 46 32 96 0 104 14-20 14-70 0-104z"/><path ${hi} d="M${x-10} 100c-10 20-10 36-4 48"/><circle cx="${x}" cy="138" r="15" fill="url(#pr)"/>`;
+const bead=(n,f)=>Array.from({length:n},(_,i)=>f(i/n*Math.PI*2,i)).join('');
+const ART={
+ earring:()=>drop(62)+drop(138),
+ necklace:()=>`<path d="M30 20C34 110 70 150 100 156 130 150 166 110 170 20" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="7 3"/><circle cx="100" cy="160" r="7" fill="none" stroke="currentColor" stroke-width="4"/><path fill="currentColor" d="M100 222c-56-34-32-66 0-44 32-22 56 10 0 44z"/><path fill="#2a1018" opacity=".16" d="M100 222V178c32-22 56 10 0 44z"/><path ${hi} d="M76 184c-6 4-6 12-2 16"/>`,
+ bracelet:()=>bead(20,(a,i)=>{const x=100+72*Math.cos(a),y=125+58*Math.sin(a);return `<circle cx="${x}" cy="${y}" r="12" fill="${i%5?'currentColor':G}"/><circle cx="${x+3}" cy="${y+3}" r="8" fill="#2a1018" opacity=".08"/><circle cx="${x-4}" cy="${y-4}" r="3.5" fill="#fff" opacity=".8"/>`}),
+ bottle:()=>`<path fill="${G}" d="M84 60h32v16H84zM74 14h52v48H74z"/><rect x="40" y="74" width="120" height="146" rx="16" fill="#fff6ef"/><path fill="currentColor" d="M50 112q50 14 100 0v86q0 12-12 12H62q-12 0-12-12z"/><path fill="#2a1018" opacity=".12" d="M126 80h22q12 0 12 12v112q0 16-16 16h-18z"/><path fill="#fff" opacity=".7" d="M48 90h7v112h-7z"/><path fill="#fffaf6" d="M72 132h56v46H72z"/><path fill="none" stroke="#b98a3c" stroke-width="2" d="M77 137h46v36H77z"/>`,
+ round:()=>`<path fill="${G}" d="M86 56h28v20H86z"/><circle cx="100" cy="36" r="24" fill="${G}"/><circle cx="100" cy="150" r="76" fill="#fff6ef"/><path fill="currentColor" d="M34 142q66 18 132 0a66 66 0 11-132 0z"/><path fill="#2a1018" opacity=".12" d="M124 78a76 76 0 010 144 100 100 0 000-144z"/><path ${hi} stroke-width="7" d="M44 126q8-24 28-36"/><circle cx="100" cy="162" r="25" fill="#fffaf6" stroke="#b98a3c" stroke-width="2"/>`,
+ mist:()=>`<path fill="${G}" d="M76 14h48v52H76z"/><rect x="62" y="66" width="76" height="160" rx="16" fill="currentColor"/><path fill="#2a1018" opacity=".14" d="M114 66h10q14 0 14 14v132q0 14-14 14h-10z"/><path fill="#fff" opacity=".5" d="M70 82h7v128h-7z"/><path fill="#fffaf6" d="M82 118h36v66H82z"/>`,
+ hijab:()=>`<path fill="currentColor" d="M100 18C56 18 46 58 49 98c2 34-10 52-24 78-8 18-11 40-11 64h172c0-24-3-46-11-64-14-26-26-44-24-78 3-40-7-80-51-80z"/><path fill="#fffaf6" d="M100 40c-22 0-31 18-31 42h62c0-24-9-42-31-42z"/><path fill="#e9c4ad" d="M100 52c-20 0-28 16-28 34 0 24 14 40 28 40s28-16 28-40c0-18-8-34-28-34z"/><path fill="currentColor" d="M66 94c4 42 60 52 68 0 24 40 4 70-40 86-36 14-52 34-56 60H14c0-28 4-50 14-70 14-26 30-42 38-76z"/><path fill="#2a1018" opacity=".13" d="M134 94c24 40 4 70-40 86-36 14-52 34-56 60h22c8-26 28-40 58-52 44-18 48-56 16-94z"/><path ${hi} d="M62 40c-10 16-8 40-6 58M52 142c-14 26-24 50-28 88M150 160c14 24 20 48 22 70"/><path ${lo} d="M140 44c10 16 8 40 6 60M80 146c-24 16-46 46-52 86M136 176c10 18 16 40 18 58"/>`,
+ isdal:()=>`<path fill="currentColor" d="M56 140c-2 34-12 66-20 90 42 9 86 9 128 0-8-24-18-56-20-90z"/><path fill="#2a1018" opacity=".12" d="M116 146h28c2 34 12 62 20 84-14 4-28 5-42 6 4-30 2-60-6-90z"/><path ${lo} d="M76 160c-2 26-8 50-14 72M100 162v72M124 160c2 26 8 50 14 72"/><path fill="currentColor" d="M100 8C78 8 72 28 74 48c2 18-20 30-28 58-5 18-6 34-8 48 40 14 84 14 124 0-2-14-3-30-8-48-8-28-30-40-28-58 2-20-4-40-26-40z"/><path fill="#fffaf6" d="M100 20c-11 0-15 8-15 20h30c0-12-4-20-15-20z"/><path fill="#e9c4ad" d="M100 25c-9 0-13 7-13 17 0 12 7 19 13 19s13-7 13-19c0-10-4-17-13-17z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="2 5" opacity=".75" d="M40 149c40 13 80 13 120 0"/><path ${hi} d="M80 72c-14 14-24 38-26 66"/><path ${lo} d="M92 72c-6 24-8 48-6 82M114 72c14 18 20 44 22 76"/>`,
+ scarf:()=>`<path fill="currentColor" d="M100 84C56 74 38 32 66 22c24-8 34 28 34 62 0-34 10-70 34-62 28 10 10 52-34 62z"/><path fill="#2a1018" opacity=".14" d="M100 84c0-34 10-70 34-62 28 10 10 52-34 62z"/><path fill="currentColor" d="M96 80c-8 50-40 92-54 140 20 10 40 6 58-4 6-44 6-90 4-136z"/><path fill="currentColor" d="M100 80c10 48 38 80 62 126-18 16-38 18-58 10-8-44-10-90-8-136z"/><path fill="#2a1018" opacity=".12" d="M100 80c10 48 38 80 62 126-18 16-38 18-58 10-8-44-10-90-4-136z"/><path fill="none" stroke="#f3dcb0" stroke-width="4" opacity=".85" d="M48 204c18 8 36 6 52-4M54 190c16 6 30 4 46-4M154 192c-16 14-34 16-52 8M146 178c-14 12-28 14-44 6"/><g fill="#f3dcb0" opacity=".85"><circle cx="84" cy="150" r="5"/><circle cx="118" cy="148" r="5"/><circle cx="88" cy="122" r="4"/><circle cx="112" cy="122" r="4"/></g><rect x="80" y="74" width="40" height="20" rx="9" fill="${G}"/>`,
+ bandana:()=>`<ellipse cx="100" cy="154" rx="70" ry="56" fill="none" stroke="#2a1018" stroke-width="30" opacity=".12"/><ellipse cx="100" cy="150" rx="70" ry="56" fill="none" stroke="currentColor" stroke-width="32"/><path ${lo} d="M30 150c2-36 30-58 66-60M170 156c-2 32-32 52-68 52"/><path ${hi} d="M44 118c10-18 24-26 42-30"/><path fill="currentColor" d="M100 88C72 40 34 34 30 58c-2 24 34 40 70 30 36 10 72-6 70-30-4-24-42-18-70 30z"/><path fill="#2a1018" opacity=".14" d="M100 88c28-48 66-54 70-30 2 24-34 40-70 30zM100 88C80 76 56 66 34 72c12 16 38 24 66 16z"/><rect x="84" y="70" width="32" height="34" rx="12" fill="currentColor"/><path ${lo} d="M94 76v22M106 76v22"/>`
+};
+const draw=(k,c)=>`<svg viewBox="0 0 200 240" aria-hidden="true" style="color:${c}">${ART[k]()}</svg>`;
+const pic=(p,c)=>p.img?`<img src="${p.img}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover">`:draw(p.art,C[c||p.colors[0]][1]);
+$('pearls').innerHTML=Array.from({length:19},(_,i)=>`<circle cx="${402+i*10.5}" cy="${548+20*Math.sin(i/3)}" r="9"/>`).join('');
+
+/* بيانات عامة */
+document.querySelectorAll('[data-name]').forEach(e=>e.textContent=STORE.name);
+$('demo').hidden=!STORE.demo;
+const later='التفاصيل هتتضاف قبل افتتاح المتجر.';
+$('policy').innerHTML=[['التوصيل',STORE.shipping||later],['الاستبدال والاسترجاع',STORE.exchange||later],['الدفع',STORE.payment||later],['الخصوصية','بيانات التوصيل بتتكتب في رسالة الطلب بس، والموقع نفسه مش بيبعتها لأي جهة.']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+$('contact').textContent=STORE.whatsapp?'واتساب: +'+STORE.whatsapp:'رقم واتساب هيتضاف قبل الافتتاح.';
+$('ship').textContent=STORE.shipping?'التوصيل: '+STORE.shipping:'تكلفة التوصيل بتتحدد عند تأكيد الطلب.';
+
+/* الأقسام والعروض */
+$('catGrid').innerHTML=CATS.filter(c=>PRODUCTS.some(p=>p.cat===c.id)).map(c=>`<button type="button" data-cat="${c.id}"><span class="pic">${draw(c.art,c.c)}</span><strong>${c.name}</strong><small>${c.note}</small></button>`).join('');
+const oSum=o=>o.items.reduce((s,i)=>s+P(i).price,0), oPrice=o=>Math.round(oSum(o)*(1-o.off/100));
+$('offerGrid').innerHTML=OFFERS.map(o=>`<article><div class="pic">${o.items.map(i=>pic(P(i))).join('')}</div><div class="t"><h3>${o.name}</h3><p>${o.about} الألوان والمقاسات بتتحدد معاكي على واتساب.</p><div class="pr">${money(oPrice(o))}<del>${money(oSum(o))}</del></div><small>خصم ${o.off}% على المجموعة${STORE.demo?'، عرض تجريبي':''}</small><button class="btn" type="button" data-offer="${o.id}">ضيفي المجموعة للسلة</button></div></article>`).join('');
+
+/* أكبر عرض يظهر تلقائيًا في أول الصفحة */
+const top1=[...OFFERS].sort((a,b)=>b.off-a.off)[0];
+if(top1)$('deal').innerHTML=`<b>خصم ${top1.off}%</b><span><strong>${top1.name}</strong><small>${money(oPrice(top1))} بدل ${money(oSum(top1))}${STORE.demo?'، عرض تجريبي':''}</small></span><button class="btn" type="button" data-offer="${top1.id}">ضيفيها للسلة</button>`;else $('deal').hidden=true;
+
+/* المنتجات */
+let cat='all';
+const norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064B-\u0652]/g,'').toLowerCase().trim();
+const alias={acc:'اكسسوارات',perf:'برفان عطر',hijab:'طرحه حجاب',scarf:'سكارف اسكارف',band:'بندانه بندنه',isdal:'اسدال'};
+$('chips').innerHTML=[{id:'all',name:'الكل'},...CATS].map(c=>`<button type="button" data-chip="${c.id}">${c.name}</button>`).join('');
+const list=()=>{
+  const words=norm($('search').value).split(/\s+/).filter(Boolean), s=+$('sort').value;
+  let r=PRODUCTS.filter(p=>{const t=norm([p.name,p.about,CATS.find(c=>c.id===p.cat).name,alias[p.cat],...Object.values(p.info),...p.colors.map(c=>C[c][0])].join(' '));return (cat==='all'||p.cat===cat)&&words.every(w=>t.includes(w))});
+  if(s)r=[...r].sort((a,b)=>(a.price-b.price)*s);
+  $('ptitle').textContent=cat==='all'?'كل المنتجات':CATS.find(c=>c.id===cat).name;
+  document.querySelectorAll('[data-chip]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.chip===cat));
+  $('none').hidden=r.length>0;
+  $('grid').innerHTML=r.map(p=>`<article><button class="pic" type="button" data-p="${p.id}" aria-label="تفاصيل ${p.name}">${pic(p)}</button><h3>${p.name}</h3><p class="m">${Object.values(p.info).slice(0,2).join('، ')}</p><div class="sw" role="img" aria-label="الألوان: ${p.colors.map(c=>C[c][0]).join('، ')}">${p.cat==='perf'?'':p.colors.map(c=>`<i title="${C[c][0]}" style="background:${C[c][1]}"></i>`).join('')}</div><div class="b"><b>${p.add&&p.add.length>1?'من ':''}${money(p.price)}</b><button class="btn" type="button" data-p="${p.id}" aria-label="اختاري ${p.name}">اختاري</button></div></article>`).join('');
+};
+const show=c=>{cat=c;$('search').value='';list();$('products').scrollIntoView()};
+
+/* تفاصيل المنتج */
+let cur={};
+const unit=(p,s)=>p.price+(p.add?p.add[Math.max(0,p.sizes.indexOf(s))]:0);
+const detail=()=>{
+  const p=P(cur.id), perf=p.cat==='perf';
+  $('pdpic').innerHTML=pic(p,cur.c);
+  $('pdt').innerHTML=`<h2 id="pdn">${p.name}</h2><p class="p">${money(unit(p,cur.s))}</p><p>${p.about}</p>`
+  +(perf?'':`<fieldset><legend>اللون</legend><div class="opts">${p.colors.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur.c}"><i style="background:${C[c][1]}"></i>${C[c][0]}</button>`).join('')}</div></fieldset>`)
+  +(p.sizes?`<fieldset><legend>${perf?'الحجم':'المقاس'}</legend><div class="opts">${p.sizes.map(s=>`<button type="button" data-s="${s}" aria-pressed="${s===cur.s}">${s}</button>`).join('')}</div></fieldset>`:'')
+  +`<ul>${Object.entries(p.info).map(([k,v])=>`<li><span>${k}</span><b>${v}</b></li>`).join('')}</ul><p class="err" id="perr" role="alert" hidden></p><div class="acts"><span class="q"><button type="button" data-n="-1" aria-label="قللي الكمية">−</button><b>${cur.q}</b><button type="button" data-n="1" aria-label="زودي الكمية">+</button></span><button class="btn" type="button" id="add">ضيفي للسلة</button></div>`;
+};
+const openP=id=>{const p=P(id);cur={id,q:1,c:p.cat==='perf'||p.colors.length===1?p.colors[0]:'',s:p.sizes?.length===1?p.sizes[0]:''};detail();$('pd').showModal();$('pd').scrollTop=0};
+
+/* السلة */
+const KEY='store-cart-v1';let cart=[];
+try{cart=(JSON.parse(localStorage.getItem(KEY))||[]).filter(l=>(P(l.id)||O(l.id))&&l.q>0)}catch{}
+const line=l=>{const o=O(l.id);if(o)return{name:'مجموعة '+o.name,opt:o.items.map(i=>P(i).name).join(' + '),price:oPrice(o),art:pic(P(o.items[0]))};const p=P(l.id);return{name:p.name,opt:[p.cat==='perf'||!C[l.c]?'':C[l.c][0],l.s].filter(Boolean).join('، '),price:unit(p,l.s),art:pic(p,C[l.c]?l.c:'')}};
+const sum=()=>cart.reduce((s,l)=>s+line(l).price*l.q,0);
+const put=l=>{const e=cart.find(x=>x.id===l.id&&x.c===l.c&&x.s===l.s);e?e.q+=l.q:cart.push(l);render()};
+const step=d=>{$('done').hidden=!d;$('full').hidden=d||!cart.length;$('empty').hidden=d||cart.length>0};
+const render=()=>{
+  try{localStorage.setItem(KEY,JSON.stringify(cart))}catch{}
+  $('count').textContent=cart.reduce((s,l)=>s+l.q,0);$('total').textContent=money(sum());
+  $('lines').innerHTML=cart.map((l,i)=>{const x=line(l);return `<div class="ln"><div class="pic">${x.art}</div><div><b>${x.name}</b><br><span>${x.opt}</span><div class="r"><span class="q"><button type="button" data-l="${i}" data-n="-1" aria-label="قللي الكمية">−</button><b>${l.q}</b><button type="button" data-l="${i}" data-n="1" aria-label="زودي الكمية">+</button></span><b>${money(x.price*l.q)}</b><button class="del" type="button" data-rm="${i}">حذف</button></div></div></div>`}).join('');
+  step(false);
+};
+let tt;const toast=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2600)};
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');
+  if(e.target.tagName==='DIALOG'){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();return}
+  if(!b)return;const d=b.dataset;
+  if('close' in d)b.closest('dialog').close();
+  else if(d.cat)show(d.cat);
+  else if(d.chip){cat=d.chip;list()}
+  else if(d.p)openP(d.p);
+  else if(d.offer){put({id:d.offer,c:'',s:'',q:1});toast('المجموعة اتضافت للسلة')}
+  else if(d.c||d.s){const k=d.c?'c':'s';cur[k]=d[k];detail();$('pdt').querySelector(`[data-${k}="${d[k]}"]`).focus()}
+  else if(d.rm){cart.splice(d.rm,1);render()}
+  else if(d.n&&d.l){const l=cart[d.l];l.q+=+d.n;if(l.q<1)cart.splice(d.l,1);render()}
+  else if(d.n){cur.q=Math.max(1,cur.q+ +d.n);detail()}
+  else if(b.id==='add'){
+    const p=P(cur.id),m=!cur.c?'اختاري اللون الأول':p.sizes&&!cur.s?(p.cat==='perf'?'اختاري الحجم الأول':'اختاري المقاس الأول'):'';
+    if(m){$('perr').textContent=m;$('perr').hidden=false;return}
+    put({...cur});$('pd').close();toast('المنتج اتضاف للسلة');
+  }
+  else if(b.id==='openCart'){step(false);$('cd').showModal()}
+  else if(b.id==='back')step(false);
+  else if(b.id==='copy'){
+    const ok=()=>{b.textContent='اتنسخت';setTimeout(()=>b.textContent='انسخي الرسالة',2000)};
+    const no=()=>{getSelection().selectAllChildren($('msg'));b.textContent='الرسالة متحددة، انسخيها'};
+    try{navigator.clipboard.writeText($('msg').textContent).then(ok,no)}catch{no()}
+  }
+});
+$('form').addEventListener('input',e=>{e.target.removeAttribute('aria-invalid');$('ferr').hidden=true});$('search').addEventListener('input',list);$('sort').addEventListener('change',list);
+
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=i=>$(i).value.trim(), ph=v('fphone').replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[\s-]/g,'').replace(/^(\+|00)?20(?=1)/,'0');
+  const bad=[['fname',!v('fname'),'اكتبي الاسم'],['fphone',!/^01[0125]\d{8}$/.test(ph),'اكتبي رقم موبايل مصري صحيح من 11 رقم'],['farea',!v('farea'),'اكتبي المحافظة والمنطقة'],['faddress',!v('faddress'),'اكتبي العنوان بالتفصيل']];
+  bad.forEach(([i,x])=>$(i).setAttribute('aria-invalid',x));
+  const f=bad.find(x=>x[1]);$('ferr').hidden=!f;
+  if(f){$('ferr').textContent=f[2];$(f[0]).focus();return}
+  const m=['طلب جديد','الاسم: '+v('fname'),'الموبايل: '+ph,'العنوان: '+v('farea')+'، '+v('faddress'),'',
+    ...cart.map((l,i)=>{const x=line(l);return `${i+1}) ${x.name}${x.opt?' - '+x.opt:''} × ${l.q} = ${money(x.price*l.q)}`}),'',
+    'إجمالي المنتجات: '+money(sum()),'التوصيل: '+(STORE.shipping||'يتحدد عند التأكيد'),...(v('fnotes')?['ملاحظات: '+v('fnotes')]:[])].join('\n');
+  $('msg').textContent=m;
+  $('wa').hidden=!STORE.whatsapp;
+  if(STORE.whatsapp)$('wa').href=`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(m)}`;
+  $('donep').textContent=STORE.whatsapp?'افتحي واتساب واضغطي إرسال. الطلب بيتأكد بعد رد المتجر عليكي.':'دي معاينة للرسالة. زرار واتساب هيظهر هنا بعد إضافة رقم المتجر.';
+  step(true);$('cd').scrollTop=0;
+});
+list();render();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
